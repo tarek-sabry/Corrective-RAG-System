@@ -151,7 +151,7 @@ The system correctly identified that the knowledge base did not contain sufficie
 ### 1. Clone the Repository
 
 ```bash
-https://github.com/tarek-sabry/Corrective-RAG-System
+git clone https://github.com/tarek-sabry/Corrective-RAG-System.git
 cd Corrective-RAG-System
 ```
 
